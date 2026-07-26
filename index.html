@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in — Cuts That Convert</title>
+<meta name="description" content="Editkaro.in — social media marketing & video editing agency. Short-form, long-form, gaming, football, eCommerce, documentary, color grading, anime & ad edits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+<div class="playhead-progress" id="playhead"></div>
+
+<!-- ================= NAV ================ -->
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">●</span>
+    <span class="brand-name">EDITKARO<span class="brand-dot">.in</span></span>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="site-nav" id="siteNav">
+    <a href="#work">Work</a>
+    <a href="#categories">Categories</a>
+    <a href="#process">Process</a>
+    <a href="#contact" class="nav-cta">Book a Cut <span class="arrow">↗️</span></a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-timeline-bg" aria-hidden="true">
+    <div class="tl-track"></div>
+  </div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow"><span class="rec-dot"></span> NOW EDITING — REEL 09 / TAKE 03</p>
+    <h1 class="hero-title">
+      WE CUT<br>
+      ATTENTION<br>
+      <span class="hero-title-outline">INTO PROFIT.</span>
+    </h1>
+    <p class="hero-sub">Editkaro.in is a social-first video editing & marketing studio. Short-form hooks, long-form retention, gaming highlight reels, football edits, product ads, documentary color, anime AMVs — cut, graded, and shipped for the feed.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">Watch the Reel</a>
+      <a href="#categories" class="btn btn-ghost">Browse Categories</a>
+    </div>
+  </div>
+  <div class="hero-scrub" aria-hidden="true">
+    <span>00:00</span><span class="scrub-line"></span><span>04:12</span>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-track">
+    <span>SHORT-FORM</span><span>•</span><span>LONG-FORM</span><span>•</span><span>GAMING</span><span>•</span>
+    <span>FOOTBALL EDITS</span><span>•</span><span>ECOMMERCE ADS</span><span>•</span><span>DOCUMENTARY</span><span>•</span>
+    <span>COLOR GRADING</span><span>•</span><span>ANIME</span><span>•</span><span>ADS</span><span>•</span>
+    <span>SHORT-FORM</span><span>•</span><span>LONG-FORM</span><span>•</span><span>GAMING</span><span>•</span>
+    <span>FOOTBALL EDITS</span><span>•</span><span>ECOMMERCE ADS</span><span>•</span><span>DOCUMENTARY</span><span>•</span>
+    <span>COLOR GRADING</span><span>•</span><span>ANIME</span><span>•</span><span>ADS</span><span>•</span>
+  </div>
+</div>
+
+<!-- ================= CATEGORY FILTER TIMELINE ================= -->
+<section class="categories" id="categories">
+  <div class="section-head">
+    <p class="section-eyebrow">02 / SELECTS</p>
+    <h2 class="section-title">Scrub through the work</h2>
+  </div>
+  <div class="filter-timeline" id="filterTimeline">
+    <button class="tick active" data-filter="all">
+      <span class="tick-mark"></span><span class="tick-label">All Clips</span>
+    </button>
+    <button class="tick" data-filter="shortform">
+      <span class="tick-mark"></span><span class="tick-label">Short-Form</span>
+    </button>
+    <button class="tick" data-filter="longform">
+      <span class="tick-mark"></span><span class="tick-label">Long-Form</span>
+    </button>
+    <button class="tick" data-filter="gaming">
+      <span class="tick-mark"></span><span class="tick-label">Gaming</span>
+    </button>
+    <button class="tick" data-filter="football">
+      <span class="tick-mark"></span><span class="tick-label">Football</span>
+    </button>
+    <button class="tick" data-filter="ecommerce">
+      <span class="tick-mark"></span><span class="tick-label">eCommerce Ads</span>
+    </button>
+    <button class="tick" data-filter="documentary">
+      <span class="tick-mark"></span><span class="tick-label">Documentary</span>
+    </button>
+    <button class="tick" data-filter="colorgrade">
+      <span class="tick-mark"></span><span class="tick-label">Color Grading</span>
+    </button>
+    <button class="tick" data-filter="anime">
+      <span class="tick-mark"></span><span class="tick-label">Anime</span>
+    </button>
+    <button class="tick" data-filter="ads">
+      <span class="tick-mark"></span><span class="tick-label">Ads</span>
+    </button>
+  </div>
+</section>
+
+<!-- ================= WORK GRID ================= -->
+<section class="work" id="work">
+  <div class="grid" id="workGrid"><!-- injected by JS --></div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process" id="process">
+  <div class="section-head">
+    <p class="section-eyebrow">03 / TIMELINE</p>
+    <h2 class="section-title">From raw footage to render</h2>
+  </div>
+  <div class="process-track">
+    <div class="process-clip">
+      <span class="clip-code">CLIP_01</span>
+      <h3>Brief & Ingest</h3>
+      <p>We pull your raw footage, brand assets, and the hook you're chasing. 24hr turnaround on the first cut.</p>
+    </div>
+    <div class="process-clip">
+      <span class="clip-code">CLIP_02</span>
+      <h3>Edit & Pace</h3>
+      <p>Story-first assembly, sound design, motion text — built for the platform it's landing on, not repurposed.</p>
+    </div>
+    <div class="process-clip">
+      <span class="clip-code">CLIP_03</span>
+      <h3>Grade & Sound</h3>
+      <p>Custom color grade, mix, and master. Every export matched to spec — 9:16, 1:1, 16:9, no stretched frames.</p>
+    </div>
+    <div class="process-clip">
+      <span class="clip-code">CLIP_04</span>
+      <h3>Ship & Iterate</h3>
+      <p>Delivered in your format of choice. We track hook-rate and retention, then iterate the next batch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="stats">
+  <div class="stat"><span class="stat-num" data-count="480">0</span><span class="stat-label">Edits Delivered</span></div>
+  <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">Content Verticals</span></div>
+  <div class="stat"><span class="stat-num" data-count="36">0</span><span class="stat-label">Avg Hrs Turnaround</span></div>
+  <div class="stat"><span class="stat-num" data-count="52">0</span><span class="stat-label">Active Clients</span></div>
+</section>
+
+<!-- ================= CONTACT / CTA ================= -->
+<section class="contact" id="contact">
+  <h2 class="contact-title">Got footage?<br>Let's <span class="text-accent">cut</span> it.</h2>
+  <p class="contact-sub">Tell us the platform, the deadline, the vibe. We'll send back a sample cut before you commit.</p>
+  <div class="contact-actions">
+    <a href="mailto:hello@editkaro.in" class="btn btn-primary btn-lg">hello@editkaro.in</a>
+    <a href="#" class="btn btn-ghost btn-lg">Instagram ↗️</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <span>© 2026 Editkaro.in — Cuts that convert.</span>
+  <span class="footer-tc">TC 00:00:00:00 — 04:12:00:00</span>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <div class="lightbox-preview" id="lightboxPreview"></div>
+    <div class="lightbox-info">
+      <span class="lightbox-cat" id="lightboxCat"></span>
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxDesc"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
